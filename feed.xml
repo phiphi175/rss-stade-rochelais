@@ -6,7 +6,7 @@
     <description>Actualités du site officiel du Stade Rochelais. Flux non officiel.</description>
     <language>fr-FR</language>
     <ttl>15</ttl>
-    <lastBuildDate>Wed, 02 Dec 2026 19:37:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:17:48 +0000</lastBuildDate>
     <item>
       <title>À Montpellier, objectif passe de trois</title>
       <link>https://www.staderochelais.com/actualites/news/a-montpellier-objectif-passe-de-trois</link>
@@ -106,6 +106,16 @@
       <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/programme-du-week-end-28-29-nov-1795518195.jpg?itok=vrFzSibh" medium="image" />
       <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/programme-du-week-end-28-29-nov-1795518195.jpg?itok=vrFzSibh" />
       <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/programme-du-week-end-28-29-nov-1795518195.jpg?itok=vrFzSibh" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>La solidarité en dehors des terrains</title>
+      <link>https://www.staderochelais.com/actualites/news/la-solidarite-en-dehors-des-terrains</link>
+      <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/la-solidarite-en-dehors-des-terrains</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0100</pubDate>
+      <description>Il y a quelques semaines, joueurs Espoirs, Féminines et joueurs du Centre de Formation du Stade Rochelais Basket se sont mobilisés pour aider la Banque...</description>
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/la-solidarite-en-dehors-des-terrains-1795686654.png?itok=f8SbAosr" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/la-solidarite-en-dehors-des-terrains-1795686654.png?itok=f8SbAosr" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/la-solidarite-en-dehors-des-terrains-1795686654.png?itok=f8SbAosr" length="0" type="image/png" />
     </item>
     <item>
       <title>Quatre jeunes rochelais en prêt !</title>
@@ -216,16 +226,6 @@
       <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/resultats-du-week-end-14-15-nov-1794845412.png?itok=VzcbzS6D" medium="image" />
       <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/resultats-du-week-end-14-15-nov-1794845412.png?itok=VzcbzS6D" />
       <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/resultats-du-week-end-14-15-nov-1794845412.png?itok=VzcbzS6D" length="0" type="image/png" />
-    </item>
-    <item>
-      <title>La solidarité en dehors des terrains | Stade Rochelais – Notre démarche RSO pour grandir ensemble</title>
-      <link>https://www.staderochelais.com/actualites/news/la-solidarite-en-dehors-des-terrains</link>
-      <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/la-solidarite-en-dehors-des-terrains</guid>
-      <pubDate>Tue, 17 Nov 2026 08:33:36 +0100</pubDate>
-      <description>Il y a quelques semaines, joueurs Espoirs, Féminines et joueurs du Centre de Formation du Stade Rochelais Basket se sont mobilisés pour aider la Banque...</description>
-      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/la-solidarite-en-dehors-des-terrains-1795686654.png?itok=f8SbAosr" medium="image" />
-      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/la-solidarite-en-dehors-des-terrains-1795686654.png?itok=f8SbAosr" />
-      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/la-solidarite-en-dehors-des-terrains-1795686654.png?itok=f8SbAosr" length="0" type="image/png" />
     </item>
     <item>
       <title>Communiqué officiel</title>
