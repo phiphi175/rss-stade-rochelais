@@ -6,16 +6,26 @@
     <description>Actualités du site officiel du Stade Rochelais. Flux non officiel.</description>
     <language>fr-FR</language>
     <ttl>15</ttl>
-    <lastBuildDate>Sat, 05 Dec 2026 11:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:13:14 +0000</lastBuildDate>
+    <item>
+      <title>Défaite au Septeo Stadium</title>
+      <link>https://www.staderochelais.com/actualites/news/defaite-au-septeo-stadium</link>
+      <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/defaite-au-septeo-stadium</guid>
+      <pubDate>Sat, 05 Dec 2026 19:25:00 +0100</pubDate>
+      <description>Pour la 11ème journée de Top 14, nos Maritimes se déplaçaient au Septeo Stadium. Pénalisés par leur indiscipline face à des Héraultais galvanisés par les 40 ans de leur club, les Rochelais se sont inclinés (45-25).</description>
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/defaite-au-septeo-stadium-1796496689.png?itok=Esh7qde0" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/defaite-au-septeo-stadium-1796496689.png?itok=Esh7qde0" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/defaite-au-septeo-stadium-1796496689.png?itok=Esh7qde0" length="0" type="image/png" />
+    </item>
     <item>
       <title>Le point infirmerie avant Montpellier</title>
       <link>https://www.staderochelais.com/actualites/news/le-point-infirmerie-avant-montpellier</link>
       <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/le-point-infirmerie-avant-montpellier</guid>
       <pubDate>Fri, 04 Dec 2026 18:45:15 +0100</pubDate>
       <description>On fait le point sur les joueurs indisponibles pour le match au Septeo Stadium.</description>
-      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/le-point-infirmerie-avant-montpellier-1796388315.png?itok=0S43GYVj" medium="image" />
-      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/le-point-infirmerie-avant-montpellier-1796388315.png?itok=0S43GYVj" />
-      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/le-point-infirmerie-avant-montpellier-1796388315.png?itok=0S43GYVj" length="0" type="image/png" />
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/le-point-infirmerie-avant-montpellier-1796388315.png?itok=fT-uscQF" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/le-point-infirmerie-avant-montpellier-1796388315.png?itok=fT-uscQF" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/le-point-infirmerie-avant-montpellier-1796388315.png?itok=fT-uscQF" length="0" type="image/png" />
     </item>
     <item>
       <title>L'équipage pour le déplacement à Montpellier</title>
