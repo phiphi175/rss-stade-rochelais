@@ -6,16 +6,26 @@
     <description>Actualités du site officiel du Stade Rochelais. Flux non officiel.</description>
     <language>fr-FR</language>
     <ttl>15</ttl>
-    <lastBuildDate>Sat, 19 Dec 2026 15:42:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:21:33 +0000</lastBuildDate>
+    <item>
+      <title>Défaite à Deflandre</title>
+      <link>https://www.staderochelais.com/actualites/news/defaite-a-deflandre-0</link>
+      <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/defaite-a-deflandre-0</guid>
+      <pubDate>Sat, 19 Dec 2026 19:37:48 +0100</pubDate>
+      <description>Malgré une belle réaction en fin de rencontre, nos Jaune et Noir s'inclinent à Marcel Deflandre (12-25). Rendez-vous dans une semaine du côté de Vannes pour tenter de rebondir.</description>
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/defaite-a-deflandre-1797704737.png?itok=h6yNzAPI" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/defaite-a-deflandre-1797704737.png?itok=h6yNzAPI" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/defaite-a-deflandre-1797704737.png?itok=h6yNzAPI" length="0" type="image/png" />
+    </item>
     <item>
       <title>Le point infirmerie avant Castres</title>
       <link>https://www.staderochelais.com/actualites/news/le-point-infirmerie-avant-castres-0</link>
       <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/le-point-infirmerie-avant-castres-0</guid>
       <pubDate>Fri, 18 Dec 2026 18:20:00 +0100</pubDate>
       <description>On fait le point sur les joueurs indisponibles pour le match contre le CO.</description>
-      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/le-point-infirmerie-avant-castres-1797608777.png?itok=UuaBYMCL" medium="image" />
-      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/le-point-infirmerie-avant-castres-1797608777.png?itok=UuaBYMCL" />
-      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/le-point-infirmerie-avant-castres-1797608777.png?itok=UuaBYMCL" length="0" type="image/png" />
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/le-point-infirmerie-avant-castres-1797608777.png?itok=QU4-SrZI" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/le-point-infirmerie-avant-castres-1797608777.png?itok=QU4-SrZI" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/le-point-infirmerie-avant-castres-1797608777.png?itok=QU4-SrZI" length="0" type="image/png" />
     </item>
     <item>
       <title>L'équipage pour la réception du CO</title>
