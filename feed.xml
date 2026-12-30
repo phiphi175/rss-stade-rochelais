@@ -6,16 +6,26 @@
     <description>Actualités du site officiel du Stade Rochelais. Flux non officiel.</description>
     <language>fr-FR</language>
     <ttl>15</ttl>
-    <lastBuildDate>Wed, 30 Dec 2026 09:53:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 17:27:56 +0000</lastBuildDate>
+    <item>
+      <title>Pau, première de 2027</title>
+      <link>https://www.staderochelais.com/actualites/news/pau-premiere-de-2027</link>
+      <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/pau-premiere-de-2027</guid>
+      <pubDate>Wed, 30 Dec 2026 11:18:08 +0100</pubDate>
+      <description>Après une fin d'année délicate, nos Jaune et Noir retrouvent Marcel Deflandre pour lancer 2027. Face à une solide formation paloise, les hommes de Ronan O'Gara auront à cœur de retrouver le chemin de la victoire et de démarrer cette nouvelle année sur une note positive....</description>
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/pau-premiere-de-2027-1798552706.png?itok=xgLvQMbj" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/pau-premiere-de-2027-1798552706.png?itok=xgLvQMbj" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/pau-premiere-de-2027-1798552706.png?itok=xgLvQMbj" length="0" type="image/png" />
+    </item>
     <item>
       <title>Un point à Vannes</title>
       <link>https://www.staderochelais.com/actualites/news/un-point-a-vannes</link>
       <guid isPermaLink="true">https://www.staderochelais.com/actualites/news/un-point-a-vannes</guid>
       <pubDate>Sun, 27 Dec 2026 17:54:07 +0100</pubDate>
-      <description>Dans une période qui se veut compliquée, les Rochelais n'auront pas réussi à ramener la victoire de La Rabine. Victimes de leur indiscipline, pris par la fougue des avants vannetais, les Jaune et Noir n'auront pas lâché pour aller chercher un point de bonus défensif en fin de...</description>
-      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/un-point-a-vannes-1798393289.png?itok=fiVZt311" medium="image" />
-      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/un-point-a-vannes-1798393289.png?itok=fiVZt311" />
-      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_9_lg/public/news-visuel/un-point-a-vannes-1798393289.png?itok=fiVZt311" length="0" type="image/png" />
+      <description>Dans une période qui se veut compliquée, les Rochelais n'auront pas réussi à ramener la victoire de La Rabine. Victimes de leur indiscipline, pris par la fougue des avants...</description>
+      <media:content url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/un-point-a-vannes-1798393289.png?itok=OMPWB8A8" medium="image" />
+      <media:thumbnail url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/un-point-a-vannes-1798393289.png?itok=OMPWB8A8" />
+      <enclosure url="https://www.staderochelais.com/sites/stade-rochelais/files/styles/ratio_16_10/public/news-visuel/un-point-a-vannes-1798393289.png?itok=OMPWB8A8" length="0" type="image/png" />
     </item>
     <item>
       <title>Le point infirmerie avant Vannes</title>
